@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0A0E1A;
+  color: #E9ECF4;
+}
+
+::selection {
+  background-color: #2F6FED;
+  color: #0A0E1A;
+}
+
+.bg-dot-grid {
+  background-image: radial-gradient(circle, #232B45 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.cursor-blink::after {
+  content: "▍";
+  color: #F5A623;
+  animation: blink 1s step-start infinite;
+  margin-left: 2px;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+.tag {
+  border: 1px solid #232B45;
+  background-color: #10172B;
+  color: #8C93A8;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #2F6FED;
+  outline-offset: 2px;
+}
