@@ -4,7 +4,7 @@ const cafgu = {
   year: "2022",
   name: "CAFGU Lending System",
   tagline: "Loan management for Bayan ng Tungawan",
-  image: "/projects/cafgu.png",
+  image: "/projects/raidkhalid.png",
   live: "https://tungawan-loan-hub.vercel.app/",
   code: null as string | null,
   stack: ["React", "Node.js", ".NET (C#)"],
@@ -24,7 +24,7 @@ const projects = [
     description:
       "End-to-end e-commerce system with a product catalog, shopping cart, order management, and admin dashboard. Deployed on Vercel with optimized PostgreSQL queries built to handle high-volume concurrent transactions.",
     stack: ["React", "Node.js", "Supabase", "PayMongo"],
-    image: "/projects/raidkhalid.png",
+    image: "/projects/cafgu.png",
     live: "https://raidkhalid-co.vercel.app/",
     code: "https://github.com/Dhanloyd/rhaidhalidco",
   },
