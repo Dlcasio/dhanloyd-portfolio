@@ -1,22 +1,10 @@
 import Image from "next/image";
 
-const raidkhalid = {
-  year: "2023",
-  name: "RaidKhalid & Co.",
-  tagline: "Official e-commerce platform for a basketball brand",
-  description:
-    "End-to-end e-commerce system with a product catalog, shopping cart, order management, and admin dashboard. Deployed on Vercel with optimized PostgreSQL queries built to handle high-volume concurrent transactions.",
-  stack: ["React", "Node.js", "Supabase", "PayMongo"],
-  image: "/projects/cafgu.png",
-  live: "https://raidkhalid-co.vercel.app/",
-  code: "https://github.com/Dhanloyd/rhaidhalidco",
-};
-
 const cafgu = {
   year: "2022",
   name: "CAFGU Lending System",
   tagline: "Loan management for Bayan ng Tungawan",
-  image: "/projects/raidkhalid.png",
+  image: "/projects/cafgu.png",
   live: "https://tungawan-loan-hub.vercel.app/",
   code: null as string | null,
   stack: ["React", "Node.js", ".NET (C#)"],
@@ -27,6 +15,42 @@ const cafgu = {
   outcome:
     "Borrower records, amortization schedules, and payment tracking moved from paper to a system that's checked in seconds instead of pulled from a ledger. The unit can now see its full loan exposure and monthly collectibles at a glance, and new members or loans are entered once instead of copied across multiple paper records — cutting both processing time and the room for manual error.",
 };
+
+const projects = [
+  {
+    year: "2023",
+    name: "RaidKhalid & Co.",
+    tagline: "Official e-commerce platform for a basketball brand",
+    description:
+      "End-to-end e-commerce system with a product catalog, shopping cart, order management, and admin dashboard. Deployed on Vercel with optimized PostgreSQL queries built to handle high-volume concurrent transactions.",
+    stack: ["React", "Node.js", "Supabase", "PayMongo"],
+    image: "/projects/raidkhalid.png",
+    live: "https://raidkhalid-co.vercel.app/",
+    code: "https://github.com/Dhanloyd/rhaidhalidco",
+  },
+  {
+    year: "2024",
+    name: "ILAW DLL Assistant",
+    tagline: "AI-generated Daily Lesson Logs for DepEd teachers",
+    description:
+      "An AI-assisted tool that turns grade level, subject, topic, and learning competency into a complete, DepEd ILAW-format Daily Lesson Log — ready to export as DOCX, PDF, or Excel. Built directly from firsthand experience as a former instructor watching lesson planning eat into teaching time.",
+    stack: ["React", "AI / LLM integration", "DOCX export"],
+    image: "/projects/ilaw.png",
+    live: "https://ilaw-forge.lovable.app",
+    code: "https://github.com/Dlcasio/ilaw-dll-assistant",
+  },
+  {
+    year: "2024",
+    name: "Chew-Z Motorparts",
+    tagline: "E-commerce and POS for a motorparts & accessories shop",
+    description:
+      "A motorparts storefront paired with a cashier-facing point-of-sale system — handling product sales, inventory tracking, and sales reporting in one place, so stock levels and revenue are always current instead of reconciled by hand.",
+    stack: ["React", "Node.js", "Inventory & reporting"],
+    image: "/projects/chewz.png",
+    live: "https://chew-z-vert.vercel.app/",
+    code: "https://github.com/Dlcasio/chew-z",
+  },
+];
 
 export default function Projects() {
   return (
@@ -115,67 +139,70 @@ export default function Projects() {
             </div>
           </div>
 
-          {/* RaidKhalid — standard card */}
-          <div className="grid md:grid-cols-2 gap-8 items-center">
-            <div>
-              <a
-                href={raidkhalid.live}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="block rounded-lg overflow-hidden border border-hairline group relative"
-              >
-                <Image
-                  src={raidkhalid.image}
-                  alt={`${raidkhalid.name} screenshot`}
-                  width={1200}
-                  height={750}
-                  className="w-full h-auto group-hover:scale-[1.02] transition-transform duration-300"
-                />
-              </a>
-            </div>
-            <div>
-              <p className="font-mono text-xs text-muted mb-2">
-                {raidkhalid.year}
-              </p>
-              <h3 className="font-display font-semibold text-2xl text-text mb-2">
-                {raidkhalid.name}
-              </h3>
-              <p className="text-accent text-sm mb-4">{raidkhalid.tagline}</p>
-              <p className="text-muted leading-relaxed mb-5">
-                {raidkhalid.description}
-              </p>
-              <div className="flex flex-wrap gap-2 mb-6">
-                {raidkhalid.stack.map((s) => (
-                  <span
-                    key={s}
-                    className="tag font-mono text-xs px-2.5 py-1 rounded"
-                  >
-                    {s}
-                  </span>
-                ))}
-              </div>
-              <div className="flex gap-4">
+          {/* Standard cards */}
+          {projects.map((p, i) => (
+            <div
+              key={p.name}
+              className="grid md:grid-cols-2 gap-8 items-center"
+            >
+              <div className={i % 2 === 1 ? "md:order-2" : ""}>
                 <a
-                  href={raidkhalid.live}
+                  href={p.live}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-sm px-4 py-2 rounded bg-accent text-ink font-medium hover:brightness-110 transition"
+                  className="block rounded-lg overflow-hidden border border-hairline group relative"
                 >
-                  Live site ↗
+                  <Image
+                    src={p.image}
+                    alt={`${p.name} screenshot`}
+                    width={1200}
+                    height={750}
+                    className="w-full h-auto group-hover:scale-[1.02] transition-transform duration-300"
+                  />
                 </a>
-                {raidkhalid.code && (
+              </div>
+              <div className={i % 2 === 1 ? "md:order-1" : ""}>
+                <p className="font-mono text-xs text-muted mb-2">{p.year}</p>
+                <h3 className="font-display font-semibold text-2xl text-text mb-2">
+                  {p.name}
+                </h3>
+                <p className="text-accent text-sm mb-4">{p.tagline}</p>
+                <p className="text-muted leading-relaxed mb-5">
+                  {p.description}
+                </p>
+                <div className="flex flex-wrap gap-2 mb-6">
+                  {p.stack.map((s) => (
+                    <span
+                      key={s}
+                      className="tag font-mono text-xs px-2.5 py-1 rounded"
+                    >
+                      {s}
+                    </span>
+                  ))}
+                </div>
+                <div className="flex gap-4">
                   <a
-                    href={raidkhalid.code}
+                    href={p.live}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-sm px-4 py-2 rounded border border-hairline text-text hover:border-accent transition"
+                    className="text-sm px-4 py-2 rounded bg-accent text-ink font-medium hover:brightness-110 transition"
                   >
-                    Source ↗
+                    Live site ↗
                   </a>
-                )}
+                  {p.code && (
+                    <a
+                      href={p.code}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-sm px-4 py-2 rounded border border-hairline text-text hover:border-accent transition"
+                    >
+                      Source ↗
+                    </a>
+                  )}
+                </div>
               </div>
             </div>
-          </div>
+          ))}
         </div>
       </div>
     </section>
