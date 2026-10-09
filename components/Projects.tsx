@@ -48,15 +48,15 @@ const caseStudies: CaseStudy[] = [
 
 const projects = [
   {
-    year: "2023",
-    name: "RaidKhalid & Co.",
-    tagline: "Official e-commerce platform for a basketball brand",
+    year: "2026",
+    name: "Nexus Core",
+    tagline: "Official e-commerce platform for all kind of business",
     description:
       "End-to-end e-commerce system with a product catalog, shopping cart, order management, and admin dashboard. Deployed on Vercel with optimized PostgreSQL queries built to handle high-volume concurrent transactions.",
     stack: ["React", "Node.js", "Supabase", "PayMongo"],
-    image: "/projects/cafgu.png",
-    live: "https://raidkhalid-co.vercel.app/",
-    code: "https://github.com/Dhanloyd/rhaidhalidco",
+    image: "/projects/nexos.png",
+    live: "https://nexora-core-rosy.vercel.app/",
+    code: "https://github.com/Dlcasio/nexor-core",
   },
   {
     year: "2026",
