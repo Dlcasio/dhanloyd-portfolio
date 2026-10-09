@@ -56,7 +56,7 @@ const projects = [
     stack: ["React", "Node.js", "Supabase", "PayMongo"],
     image: "/projects/nexos.png",
     live: "https://nexora-core-rosy.vercel.app/",
-    code: "https://github.com/Dlcasio/nexor-core",
+    code: "https://github.com/Dlcasio/nexos-core",
   },
   {
     year: "2026",
