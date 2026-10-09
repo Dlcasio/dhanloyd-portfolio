@@ -34,7 +34,7 @@ const caseStudies: CaseStudy[] = [
     name: "ILAW DLL Assistant",
     tagline: "AI-generated Daily Lesson Logs for DepEd teachers",
     image: "/projects/ilaw.png",
-    live: "https://ilaw-forge.lovable.app",
+    live: "https://ilaw-dll-hwkm.vercel.app/",
     code: "https://github.com/Dlcasio/ilaw-dll-assistant",
     stack: ["React", "TypeScript", "Supabase", "AI / LLM integration", "DOCX export"],
     problem:

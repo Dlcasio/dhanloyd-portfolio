@@ -26,7 +26,7 @@ export default function Nav() {
           ))}
         </ul>
         <a
-          href="/resume.pdf"
+          href="/Dhanloyd_Casio_Resume.docx"
           download
           className="font-mono text-sm px-4 py-2 rounded border border-accent text-accent hover:bg-accent hover:text-ink transition-colors"
         >
