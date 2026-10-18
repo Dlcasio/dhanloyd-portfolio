@@ -55,7 +55,7 @@ const projects = [
       "End-to-end e-commerce system with a product catalog, shopping cart, order management, and admin dashboard. Deployed on Vercel with optimized PostgreSQL queries built to handle high-volume concurrent transactions.",
     stack: ["React", "Node.js", "Supabase", "PayMongo"],
     image: "/projects/nexos.png",
-    live: "https://nexora-core-rosy.vercel.app/",
+    live: "https://nexora-core-phi.vercel.app/",
     code: "https://github.com/Dlcasio/nexos-core",
   },
   {
