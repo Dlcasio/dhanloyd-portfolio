@@ -21,9 +21,18 @@ const mono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Dhanloyd Casio — Full-Stack Developer",
+  metadataBase: new URL("https://dhanloyd-portfolio.vercel.app"),
+  title: "Dhanloyd Casio | Full Stack Developer & ICT Instructor",
   description:
-    "Full-stack developer building web apps with React, Next.js, Node.js and .NET. Portfolio featuring RaidKhalid & Co. and the CAFGU Lending System.",
+    "Dhanloyd Casio is a full stack developer (React, Next.js, Node.js, .NET) and ICT instructor based in Zamboanga Sibugay, Philippines. Portfolio featuring RaidKhalid & Co. and the CAFGU Lending System.",
+  alternates: { canonical: "/" },
+  openGraph: {
+    title: "Dhanloyd Casio | Full Stack Developer & ICT Instructor",
+    description:
+      "Full stack developer and ICT instructor in the Philippines.",
+    url: "/",
+    type: "website",
+  },
 };
 
 export default function RootLayout({
